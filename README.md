@@ -9,7 +9,7 @@
 | **Main skills** | Functions, data contracts, calculations, decisions, and loops |
 | **Class deliverable** | One integrated event check-in operations app |
 | **Integration file** | `src/app.py` |
-| **Testing file** | `tests/test_app.py` |
+| **Testing file** | `tests/test_app.py` for whole-flow tests |
 
 ## Scenario
 
@@ -94,7 +94,7 @@ src/
     wait_time/
     checkin_decision/
 tests/
-    test_app.py               Class testing workspace after approval
+    test_app.py               Whole-flow tests for class integration
 ```
 
 ## Lab Phases
@@ -107,7 +107,7 @@ tests/
 | **2. Design** | Teams design two data contracts | Docstrings or empty stubs |
 | **3. Review** | Representatives verify shared outputs | Approved contracts |
 | **4. Build** | Teams implement their functions | Working team modules |
-| **5. Integrate** | Write tests and connect the app | Completed `app.py` |
+| **5. Integrate** | Run the provided tests and connect the app | Completed `app.py` |
 
 
 ### Phase 1: Understand the App Flow Together
@@ -147,9 +147,12 @@ Return to your teams and write the code for your two approved functions. Follow 
 
 ### Phase 5: Integrate and Test as a Class
 
-#### Unit Test Cases
+#### Whole-Flow Test Cases
 
-As a class, write tests for these two scenarios using the approved function names.
+Two whole-flow tests are provided in `tests/test_app.py`. They call one
+app-level processing function so the entire flow can be checked without
+simulating keyboard input. As a class, make these scenarios pass using the
+approved team functions.
 
 **Case 1: Student reservation can check in**
 
@@ -171,8 +174,8 @@ successful payment-required check-in decision work together.
 Test that the larger reservation discount, no online fee, priority lane choice,
 and capacity denial work together.
 
-Before writing tests, the class will choose exact starting values and expected
-results for both scenarios on the board.
+The exact starting values and expected results are recorded in the provided
+test file.
 
 #### Building `app.py`
 
@@ -182,14 +185,18 @@ Students will lead integration using functions from a team other than their
 own. Read that team's approved data contracts, add its imports and function
 calls to `app.py`, and connect shared outputs to the next step in the flow.
 
+`main()` collects reservation details from the user and prints the summary.
+`process_reservation()` accepts those details as parameters, calls the team
+functions, and returns results for `main()` and the tests to use.
+
 
 ## Function Rules
 
 - Give each function one clear job.
 - Use parameters to receive needed data.
 - Return values for other code to use.
-- Do not use `input()` inside core functions.
-- Do not use `print()` inside core functions.
+- Use `input()` only in `main()`; team functions receive data through parameters.
+- Use `print()` only in `main()`; team functions return results.
 - A contract freezes after approval. Discuss changes before editing it.
 
 ## Run the App
@@ -200,7 +207,7 @@ python src/app.py
 
 ## Run the Tests
 
-After the class has written unit tests together:
+During integration, run the provided whole-flow tests:
 
 ```bash
 pytest
