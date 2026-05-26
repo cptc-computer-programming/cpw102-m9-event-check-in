@@ -2,9 +2,14 @@
 
 ## Your Assignment
 
-Your team must create **two functions** that together calculate reductions and
-added charges for a reservation's ticket subtotal. Decide which responsibility
-belongs in each function and what inputs each function needs.
+Your team must create **two functions**:
+
+- One function calculates and returns the numeric discount amount for the
+  reservation.
+- One function calculates and returns the numeric service fee amount for the
+  reservation.
+
+You decide the function names and the parameters needed for each function.
 
 ## Required Shared Outputs
 

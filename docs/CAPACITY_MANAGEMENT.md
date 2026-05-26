@@ -2,9 +2,14 @@
 
 ## Your Assignment
 
-Your team must create **two functions** that together calculate current event
-fullness and decide whether a reservation fits within capacity. Decide which
-responsibility belongs in each function and what inputs each function needs.
+Your team must create **two functions**:
+
+- One function calculates and returns the numeric percentage of event capacity
+  currently in use.
+- One function decides and returns whether the entire arriving reservation is
+  allowed to check in.
+
+You decide the function names and the parameters needed for each function.
 
 ## Required Shared Outputs
 
@@ -13,8 +18,7 @@ responsibility belongs in each function and what inputs each function needs.
 
 ## Available Inputs
 
-The starting app has the number of guests already checked in, the event's
-maximum capacity, and the number of guests in the arriving reservation.
+The starting app has the number of guests already checked in, the event's maximum capacity, and the number of guests in the arriving reservation.
 
 ## Business Rules
 

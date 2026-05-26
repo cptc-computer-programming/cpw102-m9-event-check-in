@@ -13,7 +13,7 @@
 
 ## Scenario
 
-The app handles one reservation arriving at an event check-in station. 
+The app helps event staff check in one reservation by calculating its ticket cost, checking whether there is room for the full reservation, estimating the wait, and reporting the next action.
 
 
 > [!NOTE]  
@@ -65,26 +65,6 @@ makes, and behavior other teams can depend on.
 
 For example, the ticket pricing file may return a subtotal that the discounts and fees file uses to calculate a discount. 
 
-## Shared Outputs
-
-A **shared output** is a value returned by one team's function that another
-team or the final app may need as input. The board review in this lab checks
-whether all shared outputs connect correctly.
-
-## App Flow
-
-```mermaid
-flowchart TD
-    A[Reservation Details] --> B[Ticket Pricing]
-    A --> C[Capacity Management]
-    A --> D[Wait Time Estimator]
-    B -->|Reservation subtotal| E[Discounts and Fees]
-    B -->|Reservation subtotal| F[Final Check-In Decision]
-    E -->|Discount and service fee| F
-    C -->|Check-in permission| F
-    D -->|Wait minutes| F
-    F --> G[Operations Summary]
-```
 
 ## Team Responsibilities
 

@@ -2,9 +2,14 @@
 
 ## Your Assignment
 
-Your team must create **two functions** that together estimate the
-reservation's wait and select a check-in lane. Decide which responsibility
-belongs in each function and what inputs each function needs.
+Your team must create **two functions**:
+
+- One function calculates and returns the estimated wait time in whole
+  minutes.
+- One function chooses and returns the check-in lane the reservation should
+  use.
+
+You decide the function names and the parameters needed for each function.
 
 ## Required Shared Outputs
 

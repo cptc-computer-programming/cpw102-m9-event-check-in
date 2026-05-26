@@ -2,9 +2,13 @@
 
 ## Your Assignment
 
-Your team must create **two functions** that together calculate a quoted final
-amount and choose the final check-in status for a reservation. Decide which
-responsibility belongs in each function and what inputs each function needs.
+Your team must create **two functions**:
+
+- One function calculates and returns the numeric quoted final amount for the
+  reservation.
+- One function chooses and returns the final check-in status for event staff.
+
+You decide the function names and the parameters needed for each function.
 
 ## Required Shared Outputs
 

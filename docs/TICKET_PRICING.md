@@ -2,9 +2,14 @@
 
 ## Your Assignment
 
-Your team must create **two functions** that together determine the ticket
-rate for a reservation and calculate its ticket subtotal. Decide which
-responsibility belongs in each function and what inputs each function needs.
+Your team must create **two functions**:
+
+- One function determines and returns the numeric per-person ticket rate for
+  the reservation.
+- One function calculates and returns the numeric ticket subtotal for the
+  whole reservation.
+
+You decide the function names and the parameters needed for each function.
 
 ## Required Shared Outputs
 
